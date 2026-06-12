@@ -10,7 +10,7 @@
 - 🎓 Graduated in Systems Analysis and Development
 - 🤝 IT Director at ASESP - Vem Sonhar
 - 💙 Passionate about technology, history, and travel
-- 🌐 Collaborator at [FESAI](www.fesai.com.br)
+- 🌐 Collaborator at [FESAI](https://www.fesai.com.br/)
 
 <h3><strong>Skills</strong></h3>
 
