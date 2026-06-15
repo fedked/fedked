@@ -5,7 +5,7 @@
 
 <h3><strong>About Me</strong></h3>
 
-- 💻 IT Professional with experience in Front-end and Back-end
+- 💻 IT Professional with experience in Front-end
 - 📚 Currently studying SQL and Database Administration
 - 🎓 Graduated in Systems Analysis and Development
 - 🤝 IT Director at ASESP - Vem Sonhar
