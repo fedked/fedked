@@ -1,6 +1,5 @@
 <h1 align="center">
   Hi! I'm Fernando and Deaf <img src="http://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="30" height="30">
-  
 </h1>
 
 <h3><strong>About Me</strong></h3>
@@ -11,6 +10,9 @@
 - 🤝 IT Director at ASESP - Vem Sonhar
 - 💙 Passionate about technology, history, and travel
 - 🌐 Collaborator at [FESAI](https://www.fesai.com.br/)
+
+<br/>
+<blockquote><i>“Code changes. Tools change. Learning continues.”</i></blockquote>
 
 <h3><strong>Skills</strong></h3>
 
