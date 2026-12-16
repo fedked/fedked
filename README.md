@@ -5,9 +5,10 @@
 <h3><strong>About Me</strong></h3>
 
 - 💻 IT Professional with experience in Front-end
-- 📚 Currently studying SQL and Database Administration
+- 📚 Currently studying IT Infrastructure and Cloud Computing
 - 🎓 Graduated in Systems Analysis and Development
-- 🤝 IT Director at ASESP - Vem Sonhar
+- 🎓 Currently pursuing a postgraduate degree in Cloud & Edge Computing (Distance Learning)
+- 🤝 Developer contributing to the development of ASSP's system (Associação de Surdos de São Paulo)
 - 💙 Passionate about technology, history, and travel
 - 🌐 Collaborator at [FESAI](https://www.fesai.com.br/)
 
