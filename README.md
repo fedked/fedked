@@ -8,7 +8,7 @@
 - 📚 Currently studying IT Infrastructure and Cloud Computing
 - 🎓 Graduated in Systems Analysis and Development
 - 🎓 Currently pursuing a postgraduate degree in Cloud & Edge Computing (Distance Learning)
-- 🤝 Developer contributing to the development of ASSP's system (Associação de Surdos de São Paulo)
+- 🤝 Developer contributing to the development of ASSP's system (Associação dos Surdos de São Paulo)
 - 💙 Passionate about technology, history, and travel
 - 🌐 Collaborator at [FESAI](https://www.fesai.com.br/)
 
