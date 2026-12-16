@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hi! I'm Fernando and Deaf <img src="http://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="30" height="30">
+  <img src="https://api.iconify.design/mdi/star.svg?color=%23e53935" width="30" alt="Red Star" /> Hi! I'm Fernando and Deaf <img src="http://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="30" height="30">
 </h1>
 
 <h3><strong>About Me</strong></h3>
